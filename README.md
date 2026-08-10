@@ -9,8 +9,9 @@ asking them to log in again.
 go get github.com/mixdive/mixdive-feedback-go
 ```
 
-> Looking for Mixdive **product analytics**? That's a separate product with
-> its own SDK: [`github.com/mixdive/mixdive-go`](https://github.com/mixdive/mixdive-go).
+> Looking for **Mixdive** itself — the self-hosted product analytics? That's
+> a separate product with its own SDK:
+> [`github.com/mixdive/mixdive-go`](https://github.com/mixdive/mixdive-go).
 > The two are independent and can be used side by side.
 
 ## Quick start

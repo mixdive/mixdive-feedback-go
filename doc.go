@@ -19,8 +19,8 @@
 // credential from the moment it leaves your server. Mint one per visit
 // rather than caching it.
 //
-// This package is the feedback platform's SDK only. Mixdive product
-// analytics is a separate product with its own SDK, package mixdive in
-// github.com/mixdive/mixdive-go — the two are independent and can be used
-// side by side.
+// This package is the feedback platform's SDK only. Mixdive itself — the
+// self-hosted product analytics — is a separate product with its own SDK,
+// package mixdive in github.com/mixdive/mixdive-go; the two are independent
+// and can be used side by side.
 package mixdivefeedback
